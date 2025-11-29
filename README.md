@@ -17,7 +17,7 @@ It allows you to store your website credentials directly in your browser — no 
 ---
 
 ## 🚀 Live Demo
-🔗 [View Live Site]()
+🔗 [View Live Site](https://github.com/Yamuna2404/SafePass-React)
 
 ## 🖼️ UI Preview
 
