@@ -45,7 +45,7 @@ It allows you to store your website credentials directly in your browser — no 
 
 ### Clone the Project
 ```bash
-git clone https://github.com/yourusername/passit.git
+git clone https://github.com/Yamuna2404/SafePass-React
 cd passit
 
 ```
